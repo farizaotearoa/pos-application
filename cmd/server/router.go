@@ -1,4 +1,4 @@
-package server
+package main
 
 import (
 	"net/http"
@@ -12,7 +12,7 @@ func NewRouter(
 ) http.Handler {
 	root := http.NewServeMux()
 
-	root.Handle("/", invoiceHandler.Routes())
+	//root.Handle("/", invoiceHandler.Routes())
 	root.Handle("/", productHandler.Routes())
 
 	return root

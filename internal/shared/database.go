@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"pos-application/internal/config"
+	"pos-application/internal/shared/config"
 	"time"
 )
 
